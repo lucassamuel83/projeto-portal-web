@@ -17,8 +17,10 @@ h1, h2, h3 {
 }
 
 header {
-  background-color: #0b0c0d;
-  padding: 25px 20px;
+ background-image: linear-gradient(rgba(11, 12, 13, 0.75), rgba(22, 23, 24, 0.85)), url('assets/images/pinguins.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 30px 20px;
   text-align: center;
   border-bottom: 2px solid #B0C4DE;
 }
@@ -26,6 +28,15 @@ header {
 header h1 {
   margin-bottom: 10px;
   color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+header nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 10px;
 }
 
 header nav a {
@@ -37,6 +48,19 @@ header nav a {
 
 header nav a:hover {
   text-decoration: underline;
+}
+
+.vidro-header {
+  background-color: rgba(22, 23, 24, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(176, 196, 222, 0.35);
+  border-radius: 16px;
+  padding: 18px 35px;
+  width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 main {
